@@ -1,0 +1,24 @@
+fastapi
+uvicorn
+pydantic
+streamlit
+
+pandas
+numpy
+scikit-learn
+joblib
+
+# DL inference
+tensorflow
+pillow
+
+# Optional utilities (OCR / image IO)
+opencv-python
+pytesseract
+
+# Common ML tooling (kept for notebooks/experiments)
+matplotlib
+seaborn
+imbalanced-learn
+xgboost
+lightgbm
